@@ -1,0 +1,3498 @@
+{
+  "version": 9,
+  "target_language": "tr-TR",
+  "decided_by": "Claude (Opus 5), bu oturumda",
+  "decided_on": "2026-11-04",
+  "decision_note": "Kararları bu oturumda ben verdim; her girdide decided_by ve decided_on yazılı. Gözden geçirip değiştirmek için girdinin target veya variants alanını düzenlemek yeterli. Koşullu girdilerde tek bir karşılık yoktur: variants listesindeki \"when\" koşulu hangi karşılığın geçerli olduğunu söyler. v9: sıradan İngilizce sözcük olduğu için \"terim değil\" kuralına takılıp yanlış çevrilecek dokuz özel ad açıkça korunur (DEVIR_BAGLAM.md 14.8/6).",
+  "schema": {
+    "target": "tek karşılık",
+    "variants": "koşullu karşılıklar: when, target, example",
+    "status": "approved uygulanır, draft öneridir, not_a_glossary_term girdi değildir"
+  },
+  "bracket_marker_survey": {
+    "distinct_leading_markers": 721,
+    "texts_with_a_leading_marker": 3896,
+    "note": "Most of the 721 are one-off action descriptions such as [Kill him]; only the recurring markers are listed above. A marker is part of the on-screen label and must keep its brackets and leading position."
+  },
+  "entries": [
+    {
+      "source": "[Accept]",
+      "target": "[Kabul Et]",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyuncu seçim etiketi; köşeli parantez ve baştaki konum korunur."
+    },
+    {
+      "source": "[Artifact]",
+      "status": "approved",
+      "note": "Item quality prefix, 123 texts.",
+      "target": "[Eser]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[CUT]",
+      "status": "approved",
+      "note": "Developer marker for cut content, 13 texts. Leave untranslated and route to review.",
+      "target": "[CUT]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[DAILY]",
+      "status": "approved",
+      "note": "Mission list category tag, 209 texts; not a dialogue choice marker.",
+      "target": "[GÜNLÜK]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[DNT]",
+      "status": "approved",
+      "note": "Developer marker: Do Not Translate. 51 texts, internal names the player is not meant to read. Leave the whole record untranslated and route it to review.",
+      "target": "[DNT]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Flirt]",
+      "status": "approved",
+      "note": "Player choice marker, 873 texts. Leading bracket marker on a player_choice_label; keep the brackets and the leading position.",
+      "target": "[Flört]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Force Persuade]",
+      "status": "approved",
+      "note": "Player choice marker, 51 texts.",
+      "target": "[Güçle İkna]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[HEROIC]",
+      "status": "approved",
+      "note": "Mission list category tag, 40 texts.",
+      "target": "[KAHRAMANLIK]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[HIDDEN]",
+      "status": "approved",
+      "note": "Developer marker for hidden internal objects, 17 texts. Leave untranslated and route to review.",
+      "target": "[HIDDEN]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Lie]",
+      "status": "approved",
+      "note": "Player choice marker, 191 texts.",
+      "target": "[Yalan]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[MASTER]",
+      "status": "approved",
+      "note": "Difficulty tag, 46 texts.",
+      "target": "[USTA]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Prototype]",
+      "status": "approved",
+      "note": "Item quality prefix, 817 texts; not a dialogue choice marker.",
+      "target": "[Prototip]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Refuse Mission]",
+      "target": "[Görevi Reddet]",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyuncu seçim etiketi; köşeli parantez ve baştaki konum korunur."
+    },
+    {
+      "source": "[Refuse Quest]",
+      "target": "[Görevi Reddet]",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyuncu seçim etiketi; köşeli parantez ve baştaki konum korunur."
+    },
+    {
+      "source": "[Romance]",
+      "status": "approved",
+      "note": "Player choice marker, 13 texts.",
+      "target": "[Romantizm]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Saboteur]",
+      "status": "approved",
+      "note": "Class-story choice marker, 43 texts.",
+      "target": "[Sabotör]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[STORY]",
+      "status": "approved",
+      "note": "Difficulty/category tag, 36 texts.",
+      "target": "[HİKÂYE]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Tease]",
+      "status": "approved",
+      "note": "Player choice marker.",
+      "target": "[Takıl]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Threaten]",
+      "status": "approved",
+      "note": "Player choice marker, 23 texts.",
+      "target": "[Tehdit]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[VETERAN]",
+      "status": "approved",
+      "note": "Difficulty tag, 46 texts.",
+      "target": "[VETERAN]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Walk Away]",
+      "target": "[Çekil Git]",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyuncu seçim etiketi; köşeli parantez ve baştaki konum korunur."
+    },
+    {
+      "source": "[WEEKLY]",
+      "status": "approved",
+      "note": "Mission list category tag, 156 texts.",
+      "target": "[HAFTALIK]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "[Whisper]",
+      "status": "approved",
+      "note": "Player choice marker.",
+      "target": "[Fısıltı]",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Academy",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Sith Academy\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 75 kullanım."
+    },
+    {
+      "source": "Accept",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Actor",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Geliştirici metninde geçen teknik sözcük (\"throwing an actor via ballistic impulse\"); oyuncunun gördüğü bir terim değil. Uygun diyalogda 120 kullanım."
+    },
+    {
+      "source": "Admiral",
+      "target": "Amiral",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 55 kullanım."
+    },
+    {
+      "source": "Advozsec",
+      "target": "Advozsec",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Agent",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; sınıf adı olarak abl/itm ailesinde karara bağlanır. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Alderaan",
+      "target": "Alderaan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 504 kullanım."
+    },
+    {
+      "source": "Alderaanian",
+      "target": "Alderaanlı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "All",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen belirteç; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 38 kullanım."
+    },
+    {
+      "source": "Alliance",
+      "target": "İttifak",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyuncunun kurduğu örgüt. Uygun diyalogda 741 kullanım."
+    },
+    {
+      "source": "Alliance Commander",
+      "target": "İttifak Komutanı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 45 kullanım."
+    },
+    {
+      "source": "Ambassador",
+      "target": "Büyükelçi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Diplomatik unvan. Uygun diyalogda 46 kullanım."
+    },
+    {
+      "source": "Arcann",
+      "target": "Arcann",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Kişi. Uygun diyalogda 385 kullanım."
+    },
+    {
+      "source": "Arcanum",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Ascendancy",
+      "target": "Yükseliş",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Attack",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yetenek adlarındaki \"Melee Attack\" gibi kalıplar abl/itm ailesi çevrilirken karara bağlanır. Çıplak \"attack\" sıradan sözcük. Uygun diyalogda 389 kullanım."
+    },
+    {
+      "source": "Axial Park",
+      "target": "Axial Parkı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 75 kullanım."
+    },
+    {
+      "source": "Back",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen belirteç; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Balmorra",
+      "target": "Balmorra",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 575 kullanım."
+    },
+    {
+      "source": "Balmorran",
+      "target": "Balmorralı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 96 kullanım."
+    },
+    {
+      "source": "Balmorrans",
+      "target": "Balmorralılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 45 kullanım."
+    },
+    {
+      "source": "Baras",
+      "target": "Baras",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Kişi. Uygun diyalogda 317 kullanım."
+    },
+    {
+      "source": "Barrager",
+      "target": "Barrager",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Balmorra'daki adı konmuş süper silah (\"Give up the Barrager\"). Uygun diyalogda 101 kullanım."
+    },
+    {
+      "source": "Basic",
+      "variants": [
+        {
+          "when": "Galaktik ortak dil",
+          "target": "Basic",
+          "example": "she speaks Basic"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Dil adı olarak korunur; sıfat olarak geçtiğinde sözlük uygulanmaz. Uygun diyalogda 46 kullanım."
+    },
+    {
+      "source": "Bastion",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 62 kullanım."
+    },
+    {
+      "source": "Battlemaster",
+      "target": "Savaş Üstadı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Belsavis",
+      "target": "Belsavis",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 387 kullanım."
+    },
+    {
+      "source": "Black Sun",
+      "target": "Black Sun",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Çete adı. Uygun diyalogda 182 kullanım."
+    },
+    {
+      "source": "Black Talon",
+      "target": "Black Talon",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gemi ve flashpoint adı. Çevrilirse \"Siyah Pençe\" olur; gemi adı korunur. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Blade",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yetenek/kod adı; abl ailesinde karara bağlanır. Uygun diyalogda 75 kullanım."
+    },
+    {
+      "source": "Blades",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Blizz",
+      "target": "Blizz",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Yoldaş. Uygun diyalogda 379 kullanım."
+    },
+    {
+      "source": "Blood",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; özel ad olduğu yerler (\"Tarro Blood\") tam adla korunur. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Bothan",
+      "target": "Bothan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 40 kullanım."
+    },
+    {
+      "source": "Bothans",
+      "target": "Bothans",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Bounties",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Bounty",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"Bounty Hunter\" sınıf adıyla birlikte karara bağlanır. Uygun diyalogda 67 kullanım."
+    },
+    {
+      "source": "Bounty Brokers Association",
+      "target": "Ödül Avcıları Birliği",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 25 kullanım."
+    },
+    {
+      "source": "Braga",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 42 kullanım."
+    },
+    {
+      "source": "Brothers",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "Builders",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Capitol Square",
+      "target": "Meclis Meydanı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Captain",
+      "variants": [
+        {
+          "when": "Askerî rütbe",
+          "target": "Yüzbaşı",
+          "example": "Captain Vorn → Yüzbaşı Vorn"
+        },
+        {
+          "when": "Gemi kaptanı, kaçakçı",
+          "target": "Kaptan",
+          "example": "the captain of the ship"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "İki rol de derlemde var; tek karşılık birini bozar. Uygun diyalogda 1178 kullanım."
+    },
+    {
+      "source": "Cartel",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Hutt Cartel\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 186 kullanım."
+    },
+    {
+      "source": "Cathar",
+      "target": "Cathar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı. Uygun diyalogda 101 kullanım."
+    },
+    {
+      "source": "Chance",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "Chancellor",
+      "target": "Şansölye",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Supreme Chancellor ile tutarlı. Uygun diyalogda 104 kullanım."
+    },
+    {
+      "source": "Chevin",
+      "target": "Chevin",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 48 kullanım."
+    },
+    {
+      "source": "Chief",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Bağlama göre şef, baş veya hitap; sabit karşılığı yok. Uygun diyalogda 90 kullanım."
+    },
+    {
+      "source": "Child",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Children",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Children of the Emperor\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 83 kullanım."
+    },
+    {
+      "source": "Children of the Emperor",
+      "target": "İmparator'un Çocukları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Grup adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 39 kullanım."
+    },
+    {
+      "source": "Chiss",
+      "target": "Chiss",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 128 kullanım."
+    },
+    {
+      "source": "Cipher",
+      "target": "Cipher",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. İmparatorluk İstihbaratı kod adı ve hitap biçimi (\"Goodbye, Cipher.\"). \"Şifre\" hitap olarak yanlış okunur. Uygun diyalogda 161 kullanım."
+    },
+    {
+      "source": "Citadel",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 44 kullanım."
+    },
+    {
+      "source": "Colicoid",
+      "target": "Colicoid",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 63 kullanım."
+    },
+    {
+      "source": "Colicoids",
+      "target": "Colicoids",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı. Uygun diyalogda 143 kullanım."
+    },
+    {
+      "source": "Colonel",
+      "target": "Albay",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Askerî rütbe. Uygun diyalogda 113 kullanım."
+    },
+    {
+      "source": "Command",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"High Command\" ve \"Fleet Command Briefing\" girdileri var; çıplak hâli cins ad. Uygun diyalogda 86 kullanım."
+    },
+    {
+      "source": "Commander",
+      "target": "Komutan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Hem rütbe hem oyuncunun İttifak unvanı için doğru. Uygun diyalogda 851 kullanım."
+    },
+    {
+      "source": "Companion",
+      "status": "approved",
+      "target": "Yoldaş",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun mekaniği terimi: oyuncunun yanındaki karakterler. Arayüzde ve diyalogda aynı karşılık kullanılır."
+    },
+    {
+      "source": "Complete",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz fiili; sözlük terimi değil. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Contract",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Core Worlds",
+      "target": "Çekirdek Dünyalar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 40 kullanım."
+    },
+    {
+      "source": "Corellia",
+      "target": "Corellia",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 786 kullanım."
+    },
+    {
+      "source": "Corellian",
+      "target": "Corellialı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Corellia'dan olan; gezegen adı korunur, ek Türkçeleşir. Uygun diyalogda 119 kullanım."
+    },
+    {
+      "source": "Corellians",
+      "target": "Corellialılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 35 kullanım."
+    },
+    {
+      "source": "Coruscant",
+      "target": "Coruscant",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 576 kullanım."
+    },
+    {
+      "source": "Council",
+      "variants": [
+        {
+          "when": "Sith tarafında, Dark Council kastediliyor",
+          "target": "Karanlık Konsey",
+          "example": "the Council has spoken"
+        },
+        {
+          "when": "Jedi tarafında, Jedi Council kastediliyor",
+          "target": "Jedi Konseyi",
+          "example": "the Council summoned you"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Çıplak \"the Council\" iki ayrı kurumu gösteriyor; hangi taraf konuşuyorsa o kurum. Uygun diyalogda 254 kullanım."
+    },
+    {
+      "source": "Cyclone",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yetenek/kod adı; abl ailesinde karara bağlanır. Uygun diyalogda 53 kullanım."
+    },
+    {
+      "source": "Czerka",
+      "target": "Czerka",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Şirket adı. Uygun diyalogda 307 kullanım."
+    },
+    {
+      "source": "Czerka Corporation",
+      "target": "Czerka Şirketi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Dark Council",
+      "target": "Karanlık Konsey",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum; iki sözcük de çevrilir. Uygun diyalogda 594 kullanım."
+    },
+    {
+      "source": "Dark Heart",
+      "target": "Karanlık Kalp",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yer/olay adı; cins addan kurulu. Uygun diyalogda 110 kullanım."
+    },
+    {
+      "source": "Dark Lord",
+      "target": "Karanlık Lord",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 72 kullanım."
+    },
+    {
+      "source": "Dark Temple",
+      "target": "Karanlık Tapınak",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 76 kullanım."
+    },
+    {
+      "source": "Dawn Herald",
+      "target": "Şafak Müjdecisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Destroy",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 40 kullanım."
+    },
+    {
+      "source": "Devaronian",
+      "target": "Devaronian",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Difficulty",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz sözcüğü. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Diplomatic Service",
+      "target": "Diplomatik Servis",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 66 kullanım."
+    },
+    {
+      "source": "Directive Seven",
+      "target": "Directive Seven",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Flashpoint adı. \"Yedinci Direktif\" içeriği anlatır ama oyundaki adı değildir. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "Dogs",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Don",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen ad/fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 48 kullanım."
+    },
+    {
+      "source": "Dread Guard",
+      "target": "Dread Guard",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Düşman grubunun adı; \"Dread Masters\" ile aynı aileden. Korunur. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Dread Masters",
+      "target": "Korku Üstatları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oricon'daki Sith lordları; unvan cins addan kurulu. Uygun diyalogda 300 kullanım."
+    },
+    {
+      "source": "Dromund Kaas",
+      "target": "Dromund Kaas",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen; iki sözcük. Uygun diyalogda 328 kullanım."
+    },
+    {
+      "source": "Dural",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen \"Gnost-Dural\" adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Eagle",
+      "target": "Kartal",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 107 kullanım."
+    },
+    {
+      "source": "Elders",
+      "target": "Yaşlılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Emperor",
+      "target": "İmparator",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sith İmparatoru unvanı. Uygun diyalogda 1518 kullanım."
+    },
+    {
+      "source": "Empire",
+      "status": "approved",
+      "note": "Hizip adı. Uygun diyalogda 5876 kullanım.",
+      "target": "İmparatorluk",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Empress",
+      "target": "İmparatoriçe",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 73 kullanım."
+    },
+    {
+      "source": "Endurance Attribute",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun istatistiği; itm/abl ailesinde karara bağlanır. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Ensign",
+      "target": "Asteğmen",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 51 kullanım."
+    },
+    {
+      "source": "Eradicators",
+      "target": "Yok Ediciler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 72 kullanım."
+    },
+    {
+      "source": "Esh-kha",
+      "target": "Esh-kha",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı; tire korunur. Uygun diyalogda 360 kullanım."
+    },
+    {
+      "source": "Eternal Alliance",
+      "target": "Ebedi İttifak",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 39 kullanım."
+    },
+    {
+      "source": "Eternal Empire",
+      "target": "Ebedi İmparatorluk",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Zakuul devleti. Uygun diyalogda 190 kullanım."
+    },
+    {
+      "source": "Eternal Fleet",
+      "target": "Ebedi Filo",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Eternal Empire ile tutarlı. Uygun diyalogda 114 kullanım."
+    },
+    {
+      "source": "Eternal Throne",
+      "target": "Ebedi Taht",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 76 kullanım."
+    },
+    {
+      "source": "Evocii",
+      "target": "Evocii",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 81 kullanım."
+    },
+    {
+      "source": "Exchange",
+      "target": "Exchange",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Suç örgütünün adı. Çevrilirse \"Borsa\" olur ve anlam tamamen kaybolur. Örgüt adı olarak korunur; \"the Exchange\" kalıbında da korunur. Uygun diyalogda 200 kullanım."
+    },
+    {
+      "source": "Fatality",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yetenek adı; abl ailesinde karara bağlanır. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Father",
+      "target": "Baba",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 86 kullanım."
+    },
+    {
+      "source": "Feast",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Feast of Prosperity\" girdisi var; çıplak hâli o adın parçası. Uygun diyalogda 64 kullanım."
+    },
+    {
+      "source": "Feast of Prosperity",
+      "target": "Bolluk Şöleni",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun içi etkinlik adı; tamamı cins addan kurulu. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Field Marshal",
+      "target": "Mareşal",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Fixer",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kod adı parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Flashpoint",
+      "variants": [
+        {
+          "when": "Oyun modu adı, arayüzde",
+          "target": "Flashpoint",
+          "example": "Group Finder: Flashpoint"
+        },
+        {
+          "when": "Diyalogda olaydan söz ediliyor",
+          "target": "kriz noktası",
+          "example": "this is a flashpoint"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüzde mod adı olarak korunması oyuncunun aradığını bulmasını kolaylaştırıyor; diyalogda cins ad. Uygun diyalogda 219 kullanım."
+    },
+    {
+      "source": "Fleet",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"Eternal Fleet\" ayrı girdi. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Fleet Command Briefing",
+      "target": "Filo Komutanlığı Brifingi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 70 kullanım."
+    },
+    {
+      "source": "Flesh Raider",
+      "target": "Et Yağmacısı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Flesh Raiders ile aynı karar, tekil hâli. Uygun diyalogda 65 kullanım."
+    },
+    {
+      "source": "Flesh Raiders",
+      "target": "Et Yağmacıları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Tython'daki saldırgan halk. Uygun diyalogda 183 kullanım."
+    },
+    {
+      "source": "Flirt",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi köşeli işaret biçimi [Flirt] → [Flört]. Çıplak \"Flirt\"/\"Flirting\" sıradan sözcük, bağlama göre çevrilir. Uygun diyalogda 1001 kullanım."
+    },
+    {
+      "source": "Force",
+      "status": "approved",
+      "note": "Yalnızca kavram sabitlenir. Aynı sözcük sıradan isim ve fiil olarak da geçiyor (\"the force of the blast\", \"forced\"); orada sözlük uygulanmaz. Kelime sınırı eşleştirmesi \"forced\" üzerinde tetiklenmiyor. Uygun diyalogda 1772 kullanım.",
+      "variants": [
+        {
+          "when": "Star Wars kavramı (the Force)",
+          "target": "Güç",
+          "example": "strong in the Force → Güç konusunda güçlü"
+        }
+      ],
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Force Persuade",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi köşeli biçim [Force Persuade]. Uygun diyalogda 54 kullanım."
+    },
+    {
+      "source": "Forge",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Fortitude",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; nitelik adı olarak abl/itm ailesinde karara bağlanır. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Fortress",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Foundry",
+      "target": "Foundry",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "İstasyon ve flashpoint adı (\"The Foundry\"). Çevrilirse \"Dökümhane\" olur. Uygun diyalogda 66 kullanım."
+    },
+    {
+      "source": "Fount of Rajivari",
+      "target": "Rajivari Pınarı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Frog-Dogs",
+      "target": "Frog-Dogs",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Galactic Republic",
+      "target": "Galaktik Cumhuriyet",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 43 kullanım."
+    },
+    {
+      "source": "Gand",
+      "target": "Gand",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 105 kullanım."
+    },
+    {
+      "source": "Gen",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kısaltma; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 46 kullanım."
+    },
+    {
+      "source": "General",
+      "target": "General",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Rütbe; Türkçede aynı sözcük. Uygun diyalogda 357 kullanım."
+    },
+    {
+      "source": "Geonosian",
+      "target": "Geonosian",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Geonosians",
+      "target": "Geonosians",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 62 kullanım."
+    },
+    {
+      "source": "Give",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Good",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen sıfat; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Gormak",
+      "target": "Gormak",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Voss yerlisi halk. Uygun diyalogda 957 kullanım."
+    },
+    {
+      "source": "Grand Champion",
+      "target": "Büyük Şampiyon",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Grand Moff",
+      "target": "Baş Moff",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Gravestone",
+      "target": "Gravestone",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Geminin adı. Çevrilirse \"Mezar Taşı\" olur. Gemi adları korunur. Uygun diyalogda 175 kullanım."
+    },
+    {
+      "source": "Great Hunt",
+      "target": "Büyük Av",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Mandalorian yarışması. Uygun diyalogda 206 kullanım."
+    },
+    {
+      "source": "Gree",
+      "target": "Gree",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 120 kullanım."
+    },
+    {
+      "source": "Green Jedi",
+      "target": "Yeşil Jedi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Corellia'daki Jedi kolu; renk sıfatı çevrilir. Uygun diyalogda 63 kullanım."
+    },
+    {
+      "source": "Grell",
+      "target": "Grell",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Guardian Holds",
+      "target": "Muhafız Kaleleri",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Hand",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; büyük harfle geçtiği yerler unvan değil deyim. Uygun diyalogda 175 kullanım."
+    },
+    {
+      "source": "Havoc",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Havoc Squad\" girdisi var; parça olarak girdi gerekmiyor. Uygun diyalogda 179 kullanım."
+    },
+    {
+      "source": "Havoc Squad",
+      "target": "Havoc Takımı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Birlik adı korunur, cins ad çevrilir. Uygun diyalogda 399 kullanım."
+    },
+    {
+      "source": "Herald",
+      "target": "Müjdeci",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Trandoshan dinî unvanı: \"Scorekeeper's Herald\", \"Dawn Herald\", ve hitap olarak \"Herald.\" Cins addan kurulu unvan. Uygun diyalogda 209 kullanım."
+    },
+    {
+      "source": "Heta",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 186 kullanım."
+    },
+    {
+      "source": "Hidden Chain",
+      "target": "Gizli Zincir",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Heta Kol'un örgütü. Uygun diyalogda 203 kullanım."
+    },
+    {
+      "source": "High Command",
+      "target": "Yüksek Komutanlık",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Horizon",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Hoth",
+      "target": "Hoth",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 442 kullanım."
+    },
+    {
+      "source": "Houk",
+      "target": "Houk",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 44 kullanım."
+    },
+    {
+      "source": "House Alde",
+      "target": "Alde Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "House Organa",
+      "target": "Organa Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 149 kullanım."
+    },
+    {
+      "source": "House Panteer",
+      "target": "Panteer Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "House Rist",
+      "target": "Rist Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 55 kullanım."
+    },
+    {
+      "source": "House Teral",
+      "target": "Teral Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 36 kullanım."
+    },
+    {
+      "source": "House Thul",
+      "target": "Thul Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 173 kullanım."
+    },
+    {
+      "source": "House Ulgo",
+      "target": "Ulgo Hanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Alderaan hanesi: hane adı korunur, \"House\" çevrilir. Uygun diyalogda 49 kullanım."
+    },
+    {
+      "source": "Hunter",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"Bounty Hunter\" sınıf adı abl/itm ailesinde karara bağlanır. Uygun diyalogda 64 kullanım."
+    },
+    {
+      "source": "Huntmaster",
+      "target": "Av Üstadı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Great Hunt görevlisi; Master kararıyla tutarlı. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "Hutt",
+      "target": "Hutt",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk adı korunur. Çekim eki kesme işaretiyle: Hutt'un, Hutt'lar. Uygun diyalogda 561 kullanım."
+    },
+    {
+      "source": "Hutt Cartel",
+      "target": "Hutt Karteli",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Hutt korunur, kartel çevrilir. Uygun diyalogda 205 kullanım."
+    },
+    {
+      "source": "Hutt Space",
+      "target": "Hutt Uzayı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Hutts",
+      "target": "Hutt'lar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Hutt ile aynı karar. Uygun diyalogda 714 kullanım."
+    },
+    {
+      "source": "Immortal",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Başarım adı; ach ailesinde karara bağlanır. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Imp",
+      "target": "İmp",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 86 kullanım."
+    },
+    {
+      "source": "Imperial",
+      "variants": [
+        {
+          "when": "Bir adı niteliyor",
+          "target": "İmparatorluk",
+          "example": "Imperial fleet → İmparatorluk donanması"
+        },
+        {
+          "when": "Kişiyi anlatan isim",
+          "target": "İmparatorluk askeri",
+          "example": "an Imperial captured us"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Hem sıfat hem isim; sıfat hâli ek almıyor, isim hâli alıyor. Uygun diyalogda 2407 kullanım."
+    },
+    {
+      "source": "Imperial Command",
+      "target": "İmparatorluk Komutanlığı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Imperial Guard",
+      "target": "İmparatorluk Muhafızı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Birlik adı; Imperial kararıyla tutarlı. Uygun diyalogda 79 kullanım."
+    },
+    {
+      "source": "Imperial Intelligence",
+      "target": "İmparatorluk İstihbaratı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum. Uygun diyalogda 207 kullanım."
+    },
+    {
+      "source": "Imperial Reclamation Service",
+      "target": "İmparatorluk Kurtarma Servisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum. Uygun diyalogda 38 kullanım."
+    },
+    {
+      "source": "Imperials",
+      "variants": [
+        {
+          "when": "İnsanlardan söz ediliyor",
+          "target": "İmparatorluk askerleri",
+          "example": "the Imperials are coming"
+        },
+        {
+          "when": "Taraf veya kuvvet anlatılıyor",
+          "target": "İmparatorluk kuvvetleri",
+          "example": "the Imperials hold the sector"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Imperial ile aynı ayrım; çoğul hâlde iki kullanım var. Uygun diyalogda 988 kullanım."
+    },
+    {
+      "source": "Imps",
+      "target": "İmpler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Asker argosu. İngilizcede Imperial kısaltılıyor; Türkçede de İmparatorluk kısaltılarak aynı küçümseyici ton korunuyor. Alternatif \"Emperyaller\" daha resmî duruyor, o yüzden seçilmedi. Uygun diyalogda 476 kullanım."
+    },
+    {
+      "source": "Infinite Empire",
+      "target": "Sonsuz İmparatorluk",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Rakata devleti. Uygun diyalogda 122 kullanım."
+    },
+    {
+      "source": "Inspect",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "Intelligence",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Imperial Intelligence\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 279 kullanım."
+    },
+    {
+      "source": "Invincible",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Başarım adı; ach ailesinde karara bağlanır. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Javelin",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gemi/yetenek adı; itm/abl ailesinde karara bağlanır. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Jawa",
+      "target": "Jawa",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 84 kullanım."
+    },
+    {
+      "source": "Jawas",
+      "target": "Jawas",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı. Uygun diyalogda 146 kullanım."
+    },
+    {
+      "source": "Jedi",
+      "status": "approved",
+      "note": "Özel ad, korunur. Türk Star Wars kullanımında yerleşik. Uygun diyalogda 4682 kullanım.",
+      "target": "Jedi",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Jedi Code",
+      "target": "Jedi Yasası",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 68 kullanım."
+    },
+    {
+      "source": "Jedi Council",
+      "target": "Jedi Konseyi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum. Uygun diyalogda 147 kullanım."
+    },
+    {
+      "source": "Jedi Enclave",
+      "target": "Jedi Sığınağı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yapı. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Jedi Knight",
+      "target": "Jedi Şövalyesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Jedi korunur, rütbe çevrilir. Uygun diyalogda 49 kullanım."
+    },
+    {
+      "source": "Jedi Master",
+      "target": "Jedi Üstadı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Jedi korunur; Master burada unvan, Üstat karşılığıyla tutarlı. Uygun diyalogda 149 kullanım."
+    },
+    {
+      "source": "Jedi Masters",
+      "target": "Jedi Üstatları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Jedi Order",
+      "target": "Jedi Tarikatı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum. Uygun diyalogda 147 kullanım."
+    },
+    {
+      "source": "Jedi Temple",
+      "target": "Jedi Tapınağı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yapı. Uygun diyalogda 106 kullanım."
+    },
+    {
+      "source": "Joiner",
+      "target": "Joiner",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Joiners",
+      "target": "Joiners",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Junction",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Just",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen belirteç; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Justicar",
+      "target": "Justicar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Nar Shaddaa'daki grubun adı (Justicars). Unvan gibi görünse de grup adıdır; korunur. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Justicars",
+      "target": "Justicars",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Coruscant'taki çete adı. Uygun diyalogda 141 kullanım."
+    },
+    {
+      "source": "Kaas",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen \"Dromund Kaas\" adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Kaleesh",
+      "target": "Kaleesh",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 43 kullanım."
+    },
+    {
+      "source": "Karr",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen \"Nomen Karr\" adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 53 kullanım."
+    },
+    {
+      "source": "Kill",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Köşeli seçim işaretlerinde (\"[Kill him]\") ve sıradan fiil olarak geçiyor. Uygun diyalogda 276 kullanım."
+    },
+    {
+      "source": "Killik",
+      "target": "Killik",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 114 kullanım."
+    },
+    {
+      "source": "Killiks",
+      "target": "Killiks",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı. Uygun diyalogda 246 kullanım."
+    },
+    {
+      "source": "King",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Kintan Kings",
+      "target": "Kintan Kralları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Kiss",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim/fiil; büyük harfi köşeli seçim işaretinden geliyor. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Knight",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"Jedi Knight\" ayrı girdi. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "Knights",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Jedi Knight\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 60 kullanım."
+    },
+    {
+      "source": "Labor Valley",
+      "target": "İşçi Vadisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Lady",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Landing",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 47 kullanım."
+    },
+    {
+      "source": "Lane",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Leave",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi [Leave]; çıplak hâli sıradan fiil. Uygun diyalogda 100 kullanım."
+    },
+    {
+      "source": "Legate",
+      "target": "Elçi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Legislature",
+      "target": "Yasama Meclisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Let",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen yardımcı fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 68 kullanım."
+    },
+    {
+      "source": "Level",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz sözcüğü. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Lie",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi [Lie]; çıplak hâli sıradan fiil/isim. Uygun diyalogda 221 kullanım."
+    },
+    {
+      "source": "Lieutenant",
+      "target": "Teğmen",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Bu derlemde yalnızca askerî rütbe. Uygun diyalogda 644 kullanım."
+    },
+    {
+      "source": "lightsaber",
+      "status": "approved",
+      "target": "ışın kılıcı",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yerleşik Türkçe Star Wars karşılığı."
+    },
+    {
+      "source": "Lord",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sith unvanı olarak korunur, cins ad olarak çevrilir; sabit tek karşılık verilmedi. Uygun diyalogda 76 kullanım."
+    },
+    {
+      "source": "Major",
+      "target": "Binbaşı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Bu derlemde yalnızca askerî rütbe. Uygun diyalogda 485 kullanım."
+    },
+    {
+      "source": "Makeb",
+      "target": "Makeb",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 499 kullanım."
+    },
+    {
+      "source": "Maker",
+      "target": "Yaratıcı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Malgus",
+      "target": "Malgus",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Kişi. Uygun diyalogda 555 kullanım."
+    },
+    {
+      "source": "Mandalorian",
+      "target": "Mandaloryalı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Türkçe ek alırken doğal okunuyor: Mandaloryalının, Mandaloryalılar. Uygun diyalogda 355 kullanım."
+    },
+    {
+      "source": "Mandalorians",
+      "target": "Mandaloryalılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Mandalorian ile aynı karar. Uygun diyalogda 360 kullanım."
+    },
+    {
+      "source": "Mandos",
+      "target": "Mandolar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 53 kullanım."
+    },
+    {
+      "source": "Massassi",
+      "target": "Massassi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 38 kullanım."
+    },
+    {
+      "source": "Master",
+      "variants": [
+        {
+          "when": "Bir adın önünde Jedi unvanı",
+          "target": "Üstat",
+          "example": "Master Yuon Par → Üstat Yuon Par"
+        },
+        {
+          "when": "Çırağın efendisi (Sith veya Jedi)",
+          "target": "efendi",
+          "example": "my master → efendim"
+        },
+        {
+          "when": "Bir kişinin veya droidin gerçek sahibi",
+          "target": "efendi",
+          "example": "the slave's master"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Üç ayrı şey; tek karşılık ikisini bozar. Jedi unvanı ile efendilik ayrı sözcük alıyor. Uygun diyalogda 739 kullanım."
+    },
+    {
+      "source": "Master Jedi",
+      "target": "Üstat Jedi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Hitap kalıbı: \"Master Jedi, I owe you my life\" → \"Üstat Jedi, hayatımı sana borçluyum\". Uygun diyalogda 327 kullanım."
+    },
+    {
+      "source": "Masters",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Master girdisinin çoğulu; koşullu Master kararı geçerli. Uygun diyalogda 156 kullanım."
+    },
+    {
+      "source": "Mastery",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun istatistiği; itm/abl ailesi çevrilirken karara bağlanır. Uygun diyalogda 52 kullanım."
+    },
+    {
+      "source": "Mastery Attribute",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun istatistiği; itm/abl ailesinde karara bağlanır. Uygun diyalogda 104 kullanım."
+    },
+    {
+      "source": "Matriarch",
+      "target": "Ana Reis",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 28 kullanım."
+    },
+    {
+      "source": "Megasecurity Ward",
+      "target": "Yüksek Güvenlik Koğuşu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Meridian Complex",
+      "target": "Meridian Tesisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Messengers",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "Migrant Merchants",
+      "target": "Göçmen Tüccarlar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 43 kullanım."
+    },
+    {
+      "source": "Minister",
+      "target": "Bakan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Minister of Intelligence",
+      "target": "İstihbarat Bakanı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Mission",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz sözcüğü. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Moffs",
+      "target": "Moff'lar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Morgukai",
+      "target": "Morgukai",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Mother",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; kişi adı olduğu yerde tam adla geçiyor. Uygun diyalogda 35 kullanım."
+    },
+    {
+      "source": "Mountain",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Mystic",
+      "target": "Mistik",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Voss toplumundaki görevli; cins ad. Uygun diyalogda 220 kullanım."
+    },
+    {
+      "source": "Mystics",
+      "target": "Mistikler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Mystic ile aynı karar. Uygun diyalogda 282 kullanım."
+    },
+    {
+      "source": "Nalen",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 45 kullanım."
+    },
+    {
+      "source": "Nar Shaddaa",
+      "target": "Nar Shaddaa",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen; iki sözcük. Uygun diyalogda 538 kullanım."
+    },
+    {
+      "source": "Nebula",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Nightmare Lands",
+      "target": "Kâbus Diyarı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Voss'taki bölge. Uygun diyalogda 159 kullanım."
+    },
+    {
+      "source": "Nikto",
+      "target": "Nikto",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 54 kullanım."
+    },
+    {
+      "source": "Nine",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen sayı; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 37 kullanım."
+    },
+    {
+      "source": "Nok",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 49 kullanım."
+    },
+    {
+      "source": "Nothing",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen belirsiz adıl; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Nova Blades",
+      "target": "Nova Blades",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Korsan örgütü adı. Uygun diyalogda 134 kullanım."
+    },
+    {
+      "source": "Nul",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kesme işaretli adların parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 137 kullanım."
+    },
+    {
+      "source": "Old World",
+      "target": "Eski Dünya",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "One",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen sayı; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 55 kullanım."
+    },
+    {
+      "source": "Operation",
+      "target": "Operasyon",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun modu adı. Uygun diyalogda 144 kullanım."
+    },
+    {
+      "source": "Operations",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz sözcüğü; \"Operation\" girdisi var. Uygun diyalogda 25 kullanım."
+    },
+    {
+      "source": "Order",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Jedi Order\" girdisi var; çıplak \"order\" sıradan isim/fiil. Uygun diyalogda 143 kullanım."
+    },
+    {
+      "source": "Order of Revan",
+      "target": "Revan Tarikatı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 42 kullanım."
+    },
+    {
+      "source": "Organas",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen hane adının çoğulu; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Orgus",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 52 kullanım."
+    },
+    {
+      "source": "Ortolans",
+      "target": "Ortolans",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 36 kullanım."
+    },
+    {
+      "source": "Outer Rim",
+      "target": "Dış Sınır",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Coğrafi bölge adı; cins addan kurulu. Uygun diyalogda 129 kullanım."
+    },
+    {
+      "source": "Outlander",
+      "variants": [
+        {
+          "when": "Oyuncuya Zakuul'da verilen unvan",
+          "target": "Yabancı",
+          "example": "the Outlander has returned"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Zakuul halkının oyuncuya taktığı ad; sıradan kullanımı yok sayılmaz. Uygun diyalogda 193 kullanım."
+    },
+    {
+      "source": "Padawan",
+      "target": "Padawan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Yerleşik Star Wars terimi. Uygun diyalogda 483 kullanım."
+    },
+    {
+      "source": "Padawans",
+      "target": "Padawanlar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 59 kullanım."
+    },
+    {
+      "source": "People",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Planet",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Planet Prison",
+      "target": "Gezegen Hapishanesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 23 kullanım."
+    },
+    {
+      "source": "Please",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen nezaket sözcüğü; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Power",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; büyük harfi cümle başı veya yetenek adından geliyor. Uygun diyalogda 20 kullanım."
+    },
+    {
+      "source": "Presence Attribute",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Oyun istatistiği; itm/abl ailesinde karara bağlanır. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Prime",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Private",
+      "target": "Er",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Promenade",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Protectors",
+      "target": "Koruyucular",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 57 kullanım."
+    },
+    {
+      "source": "Rakata",
+      "target": "Rakata",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 213 kullanım."
+    },
+    {
+      "source": "Rattataki",
+      "target": "Rattataki",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 63 kullanım."
+    },
+    {
+      "source": "Reclamation Service",
+      "target": "Kurtarma Servisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Red Light Sector",
+      "target": "Kızıl Fener Mahallesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Refuse",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi [Refuse Quest]/[Refuse Mission] biçimleri. Çıplak \"refuse\" sıradan fiil. Uygun diyalogda 629 kullanım."
+    },
+    {
+      "source": "Refuse Mission",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi köşeli biçim [Refuse Mission]. Uygun diyalogda 56 kullanım."
+    },
+    {
+      "source": "Refuse Quest",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi köşeli biçim [Refuse Quest]. Uygun diyalogda 54 kullanım."
+    },
+    {
+      "source": "Regulators",
+      "target": "Regulators",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Çete adı. Uygun diyalogda 158 kullanım."
+    },
+    {
+      "source": "Remain",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Republic",
+      "status": "approved",
+      "note": "Hizip adı. Uygun diyalogda 7414 kullanım.",
+      "target": "Cumhuriyet",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Republic Army",
+      "target": "Cumhuriyet Ordusu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Republic Special Forces",
+      "target": "Cumhuriyet Özel Kuvvetleri",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Special Forces ile tutarlı. Uygun diyalogda 25 kullanım."
+    },
+    {
+      "source": "Revan",
+      "target": "Revan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Kişi. Uygun diyalogda 382 kullanım."
+    },
+    {
+      "source": "Revanite",
+      "target": "Revancı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Revan'ı izleyenler; özel ad + ek. Uygun diyalogda 63 kullanım."
+    },
+    {
+      "source": "Revanites",
+      "target": "Revancılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Revanite ile aynı karar. Uygun diyalogda 193 kullanım."
+    },
+    {
+      "source": "Rift Alliance",
+      "target": "Yarık İttifakı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 43 kullanım."
+    },
+    {
+      "source": "Rishii",
+      "target": "Rishii",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 39 kullanım."
+    },
+    {
+      "source": "Rodian",
+      "target": "Rodian",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 42 kullanım."
+    },
+    {
+      "source": "Sacking of Coruscant",
+      "target": "Coruscant Yağması",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Sand People",
+      "target": "Kum İnsanları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Tatooine halkı; cins addan kurulu. Uygun diyalogda 189 kullanım."
+    },
+    {
+      "source": "Satele",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 83 kullanım."
+    },
+    {
+      "source": "Say",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Science Bureau",
+      "target": "Bilim Bürosu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Scions",
+      "target": "Evlatlar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 25 kullanım."
+    },
+    {
+      "source": "Scorekeeper",
+      "target": "Hesap Tutan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Trandoshan tanrısı: \"Praise Scorekeeper\", \"Herald of Scorekeeper\". Ad, tanrının işlevini anlatan bir bileşik; Dread Masters → Korku Üstatları kararıyla aynı mantık. Uygun diyalogda 164 kullanım."
+    },
+    {
+      "source": "Section",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz sözcüğü. Uygun diyalogda 25 kullanım."
+    },
+    {
+      "source": "Seeds",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Seeds of Rage\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 45 kullanım."
+    },
+    {
+      "source": "Selkath",
+      "target": "Selkath",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 127 kullanım."
+    },
+    {
+      "source": "Selonian",
+      "target": "Selonian",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 52 kullanım."
+    },
+    {
+      "source": "Selonians",
+      "target": "Selonians",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 58 kullanım."
+    },
+    {
+      "source": "Senate",
+      "target": "Senato",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum. Uygun diyalogda 203 kullanım."
+    },
+    {
+      "source": "Senate Tower",
+      "target": "Senato Kulesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Senator",
+      "target": "Senatör",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Siyasi unvan. Uygun diyalogda 245 kullanım."
+    },
+    {
+      "source": "Senators",
+      "target": "Senatörler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 40 kullanım."
+    },
+    {
+      "source": "Separatists",
+      "target": "Ayrılıkçılar",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 66 kullanım."
+    },
+    {
+      "source": "Sergeant",
+      "target": "Çavuş",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Bu derlemde yalnızca askerî rütbe. Uygun diyalogda 330 kullanım."
+    },
+    {
+      "source": "Shaddaa",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen \"Nar Shaddaa\" adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Shadow",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; sınıf adı olarak abl/itm ailesinde karara bağlanır. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Shadow Syndicate",
+      "target": "Shadow Syndicate",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Örgüt adı. \"Gölge Sendikası\" cazip ama örgütün oyundaki adı budur; korunur. Uygun diyalogda 79 kullanım."
+    },
+    {
+      "source": "Shadow Town",
+      "target": "Gölge Kasabası",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 78 kullanım."
+    },
+    {
+      "source": "Shae",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 143 kullanım."
+    },
+    {
+      "source": "Shock",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Yetenek adı; abl ailesinde karara bağlanır. Uygun diyalogda 76 kullanım."
+    },
+    {
+      "source": "Shrine of Healing",
+      "target": "Şifa Mabedi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Voss'taki yapı; tamamı cins addan kurulu. Uygun diyalogda 66 kullanım."
+    },
+    {
+      "source": "Silencer",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gemi/yetenek adı; itm ailesinde karara bağlanır. Uygun diyalogda 22 kullanım."
+    },
+    {
+      "source": "Silencers",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gemi/yetenek adı; itm ailesinde karara bağlanır. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Sith",
+      "status": "approved",
+      "note": "Özel ad, korunur. Türk Star Wars kullanımında yerleşik. Uygun diyalogda 4037 kullanım.",
+      "target": "Sith",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04"
+    },
+    {
+      "source": "Sith Academy",
+      "target": "Sith Akademisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Sith Emperor",
+      "target": "Sith İmparatoru",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 66 kullanım."
+    },
+    {
+      "source": "Sith Empire",
+      "target": "Sith İmparatorluğu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Empire kararıyla tutarlı. Uygun diyalogda 199 kullanım."
+    },
+    {
+      "source": "Sith Intelligence",
+      "target": "Sith İstihbaratı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Sith Lord",
+      "target": "Sith Lordu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sith korunur, unvan çekimlenir. Uygun diyalogda 213 kullanım."
+    },
+    {
+      "source": "Sith Lords",
+      "target": "Sith Lordları",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 61 kullanım."
+    },
+    {
+      "source": "Slam",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 26 kullanım."
+    },
+    {
+      "source": "Special Forces",
+      "target": "Özel Kuvvetler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Birlik türü. Uygun diyalogda 50 kullanım."
+    },
+    {
+      "source": "Spire",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 42 kullanım."
+    },
+    {
+      "source": "Spirit",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim. Uygun diyalogda 37 kullanım."
+    },
+    {
+      "source": "Spirit of Vengeance",
+      "target": "İntikam Ruhu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Squad",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Havoc Squad\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 221 kullanım."
+    },
+    {
+      "source": "Star",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Star Cabal",
+      "target": "Yıldız Kabalı",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 37 kullanım."
+    },
+    {
+      "source": "Star Fortress",
+      "target": "Yıldız Kalesi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Zakuul yapısı. Uygun diyalogda 111 kullanım."
+    },
+    {
+      "source": "Start",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz fiili; sözlük terimi değil. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Start Master Mode",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz düğmesi; zorluk etiketi girdileriyle birlikte çevrilir. Uygun diyalogda 56 kullanım."
+    },
+    {
+      "source": "Start Story Mode",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz düğmesi. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Start Veteran Mode",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Arayüz düğmesi. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Story",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Zorluk etiketi [STORY] ayrı girdi; çıplak hâli sıradan isim. Uygun diyalogda 35 kullanım."
+    },
+    {
+      "source": "Strategic Information Service",
+      "target": "Stratejik İstihbarat Servisi",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Subject",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Sun",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"Black Sun\" ayrı bir çete adı ve korunur. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Supreme Chancellor",
+      "target": "Yüce Şansölye",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Cumhuriyet'in en üst siyasi unvanı. Uygun diyalogda 148 kullanım."
+    },
+    {
+      "source": "Supreme Commander",
+      "target": "Başkomutan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 39 kullanım."
+    },
+    {
+      "source": "Syndicate",
+      "target": "Sendika",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Unvan veya rol; cins ad olduğu için çevrilir. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "Take",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 27 kullanım."
+    },
+    {
+      "source": "Talz",
+      "target": "Talz",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 146 kullanım."
+    },
+    {
+      "source": "Taris",
+      "target": "Taris",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 509 kullanım."
+    },
+    {
+      "source": "Tarisian",
+      "target": "Tarisli",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 40 kullanım."
+    },
+    {
+      "source": "Tarro",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Tatooine",
+      "target": "Tatooine",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 421 kullanım."
+    },
+    {
+      "source": "Temple",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "\"Jedi Temple\" girdisi var; çıplak hâli cins ad. Uygun diyalogda 55 kullanım."
+    },
+    {
+      "source": "Theron",
+      "target": "Theron",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Kişi. Uygun diyalogda 307 kullanım."
+    },
+    {
+      "source": "Threaten",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sözlük girdisi köşeli biçim [Threaten]. Uygun diyalogda 49 kullanım."
+    },
+    {
+      "source": "Three",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Çoğunlukla sayı (\"Three moves is my limit\"); \"Three Families\" ayrı girdi. Uygun diyalogda 152 kullanım."
+    },
+    {
+      "source": "Three Families",
+      "target": "Üç Aile",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Nar Shaddaa'daki hizip. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Thuls",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen hane adının çoğulu; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Tion Hegemony",
+      "target": "Tion Hegemonyası",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Ton",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen ad parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Trandoshan",
+      "target": "Trandoshan",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 81 kullanım."
+    },
+    {
+      "source": "Trandoshans",
+      "target": "Trandoshans",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 46 kullanım."
+    },
+    {
+      "source": "Treaty of Coruscant",
+      "target": "Coruscant Antlaşması",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 47 kullanım."
+    },
+    {
+      "source": "Trial",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Try",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan fiil. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Turn",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 39 kullanım."
+    },
+    {
+      "source": "Twi'lek",
+      "target": "Twi'lek",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Halk adı; kesme işareti korunur. Türkçe ek de kesmeyle: Twi'lek'ler, Twi'lek'in. Uygun diyalogda 102 kullanım."
+    },
+    {
+      "source": "Twi'leks",
+      "target": "Twi'leks",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Twi'lek ile aynı karar; Türkçede Twi'lek'ler. Uygun diyalogda 31 kullanım."
+    },
+    {
+      "source": "Two",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen sayı; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 67 kullanım."
+    },
+    {
+      "source": "Ugnaught",
+      "target": "Ugnaught",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 20 kullanım."
+    },
+    {
+      "source": "Ulgos",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen hane adının çoğulu; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 47 kullanım."
+    },
+    {
+      "source": "Umbra",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 29 kullanım."
+    },
+    {
+      "source": "Unbeatable",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Başarım adı; ach ailesinde karara bağlanır. Uygun diyalogda 33 kullanım."
+    },
+    {
+      "source": "Unknown Regions",
+      "target": "Bilinmeyen Bölgeler",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Uprising",
+      "target": "Uprising",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Görev listesinde oyun modu etiketi (\"[STORY] Uprising: Crimson Fang\"). Oyuncunun aradığını bulabilmesi için korunur. Uygun diyalogda 120 kullanım."
+    },
+    {
+      "source": "Veil",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 21 kullanım."
+    },
+    {
+      "source": "Vengeance",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; disiplin adı olarak abl ailesinde karara bağlanır. Uygun diyalogda 32 kullanım."
+    },
+    {
+      "source": "Veteran",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Zorluk etiketi [VETERAN] ayrı girdi; çıplak hâli sıradan isim. Uygun diyalogda 34 kullanım."
+    },
+    {
+      "source": "Voice",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sıradan isim; \"the Voice\" unvanı olduğu yerler Voss bağlamında ayrıca incelenir. Uygun diyalogda 63 kullanım."
+    },
+    {
+      "source": "Voidwolf",
+      "target": "Voidwolf",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kötü karakterin lakabı. Lakap özel ad gibi korunur; \"Boşluk Kurdu\" oyuncunun tanıdığı adı tanınmaz hâle getirir. Uygun diyalogda 172 kullanım."
+    },
+    {
+      "source": "Voss",
+      "target": "Voss",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen ve halkı; npc, plc ve stg nesnesi olarak da geçiyor. Uygun diyalogda 1616 kullanım."
+    },
+    {
+      "source": "Walk",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen fiil; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 45 kullanım."
+    },
+    {
+      "source": "Watcher",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kod adı parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 36 kullanım."
+    },
+    {
+      "source": "Watchers",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kod adı parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "White Maw",
+      "target": "White Maw",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Korsan örgütü adı. Uygun diyalogda 232 kullanım."
+    },
+    {
+      "source": "Wild Space",
+      "target": "Vahşi Uzay",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Kurum, birlik, yer veya belge adı; cins addan kurulu olduğu için çevrilir. Uygun diyalogda 24 kullanım."
+    },
+    {
+      "source": "Wookiee",
+      "target": "Wookiee",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 136 kullanım."
+    },
+    {
+      "source": "Wookiees",
+      "target": "Wookiees",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Halk veya tür adı, korunur. Türkçe ek doğrudan eklenir. Uygun diyalogda 53 kullanım."
+    },
+    {
+      "source": "Works",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen cins ad; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 30 kullanım."
+    },
+    {
+      "source": "Wrath",
+      "variants": [
+        {
+          "when": "Oyuncunun unvanı (the Emperor's Wrath)",
+          "target": "İmparator'un Gazabı",
+          "example": "you are the Emperor's Wrath"
+        }
+      ],
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Sith Warrior'ın unvanı; aynı sözcük sıradan isim olarak da geçiyor. Uygun diyalogda 253 kullanım. Aynı sözcüğün sıradan isim/fiil kullanımında sözlük uygulanmaz; koşul yalnızca yukarıdaki kullanım için geçerli."
+    },
+    {
+      "source": "Yes",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen onay sözcüğü; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 68 kullanım."
+    },
+    {
+      "source": "Yuon",
+      "target": null,
+      "status": "not_a_glossary_term",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Büyük harfle geçen kişi adının parçası; sözlük terimi değil, bağlama göre çevrilir. Uygun diyalogda 108 kullanım."
+    },
+    {
+      "source": "Zakuul",
+      "target": "Zakuul",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Özel ad, korunur. Gezegen. Uygun diyalogda 365 kullanım."
+    },
+    {
+      "source": "Zakuulan",
+      "target": "Zakuullu",
+      "status": "approved",
+      "decided_by": "Claude (Opus 5), bu oturumda",
+      "decided_on": "2026-11-04",
+      "note": "Gezegen adı korunur, Türkçe ek eklenir. Uygun diyalogda 41 kullanım."
+    },
+    {
+      "source": "Acolyte",
+      "target": "Akolit",
+      "status": "approved",
+      "decided_by": "Proje sahibi, 2026-11-14; öneri Claude",
+      "decided_on": "2026-11-14",
+      "note": "Sith rütbesi: Korriban Akademisi öğrencisi, henüz bir Sith Lordu tarafından seçilmemiş. Apprentice (Çırak) ile AYNI DEĞİL; hikâyede akolitlikten çıraklığa geçiş bir terfidir, iki rütbe aynı kelimeyle çevrilmez. Ekler ince ünlüyle: akoliti, akolitler. İlk geçişte 577 satırın yalnız 52'si böyle çevrilmişti, çoğu \"çırak\" olmuştu."
+    },
+    {
+      "source": "Acolytes",
+      "target": "Akolitler",
+      "status": "approved",
+      "decided_by": "Proje sahibi, 2026-11-14; öneri Claude",
+      "decided_on": "2026-11-14",
+      "note": "Sith rütbesi: Korriban Akademisi öğrencisi, henüz bir Sith Lordu tarafından seçilmemiş. Apprentice (Çırak) ile AYNI DEĞİL; hikâyede akolitlikten çıraklığa geçiş bir terfidir, iki rütbe aynı kelimeyle çevrilmez. Ekler ince ünlüyle: akoliti, akolitler. İlk geçişte 577 satırın yalnız 52'si böyle çevrilmişti, çoğu \"çırak\" olmuştu."
+    }
+  ]
+}

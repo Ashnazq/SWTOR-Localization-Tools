@@ -1,0 +1,24 @@
+# secrets: never commit keys
+.env
+apikey.txt
+*.key
+
+# game data and anything derived from it
+*.tor
+*.orig
+*.gfx
+*.stb
+backup/
+out/
+context/*.sqlite*
+context/batch_*/
+context/pilot_*/
+installer/*.exe
+installer/*.bin
+installer/*.png
+installer/*.ico
+installer/yama.json
+
+# python
+__pycache__/
+*.pyc
